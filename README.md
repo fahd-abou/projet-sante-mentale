@@ -51,4 +51,4 @@ Les scripts R et les requêtes SQL seront ajoutés prochainement.
 
 Projet académique réalisé en équipe de 4 dans le cadre des UE *Bases de
 données* et *Sciences des données 2*, Université Paul-Valéry Montpellier 3.
-Mon rôle : requêtes R et SQL, rédaction du rapport.# projet-sante-mentale
+Mon rôle : requêtes R et SQL, rédaction du rapport.
